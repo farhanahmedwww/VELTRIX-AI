@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "688366216428",
+    "project_id": "veltrix-ai-6a0cf",
+    "storage_bucket": "veltrix-ai-6a0cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688366216428:android:99ec143b18e9d26c8771c9",
+        "android_client_info": {
+          "package_name": "com.veltrix.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDriThqbD9dzYCaJHE5VmEuR5YSvHbCaMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688366216428:android:2c1b05e7a7e428338771c9",
+        "android_client_info": {
+          "package_name": "com.veltrix.ai.base"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDriThqbD9dzYCaJHE5VmEuR5YSvHbCaMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
